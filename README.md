@@ -1,6 +1,6 @@
 # Hi, I'm Suraj Khan 👋
 
-### Software Developer | React.js | JavaScript | MERN Stack
+### Frontend Developer | React.js | JavaScript | MERN Stack
 
 <p>
   <a href="mailto:surajkhanghatal@gmail.com">
@@ -14,20 +14,36 @@
   </a>
 </p>
 
-I'm a Computer Science and Engineering graduate focused on building practical web applications. I enjoy developing responsive user interfaces with React.js and JavaScript, and I'm expanding my skills in backend development with Node.js, Express.js, and MongoDB.
+I'm a Computer Science and Engineering graduate interested in building practical web applications. I work with React.js and JavaScript to create responsive user interfaces, and I'm developing my backend skills through hands-on projects using Node.js, Express.js, and MongoDB.
 
 ## About Me
 
 - 🎓 B.Tech in Computer Science and Engineering (2024)
-- 💻 Interested in frontend and full-stack web development
+- 💻 Focused on frontend and full-stack web development
 - ⚛️ Building interactive web applications with React.js
 - 🚀 Developing portfolio projects including Shopora and Qevora Helpdesk
-- 🌱 Currently strengthening JavaScript and MERN stack development skills
+- 🌱 Strengthening JavaScript and MERN stack development skills
 - 📍 West Bengal, India
+
+## Internship Experience
+
+### Java Full Stack Development Intern
+**QSpiders – A Unit of Test Yantra Software Solutions (India) Pvt. Ltd.**  
+Bangalore, India | **8 Months**
+
+- Completed hands-on Java Full Stack development training and practical assignments.
+- Practised Java programming, object-oriented concepts, SQL, JDBC, Servlets, JSP, Hibernate, and Spring technologies.
+- Worked on application development exercises to strengthen programming and problem-solving skills.
+
+## Education
+
+**Bachelor of Technology (B.Tech) — Computer Science and Engineering**  
+College of Engineering & Management, Kolaghat  
+2020 – 2024 | **CGPA: 8.38**
 
 ## Technical Skills
 
-**Frontend**
+**Frontend Development**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
@@ -41,17 +57,17 @@ I'm a Computer Science and Engineering graduate focused on building practical we
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
+**Programming & Database Knowledge**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
 **Tools**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-
-**Additional Knowledge**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ## Featured Projects
 
@@ -77,7 +93,7 @@ A responsive e-commerce frontend built with React.js, JavaScript, and Tailwind C
 
 ### 🎫 [Qevora Helpdesk — Full-Stack Ticket Management Application](https://github.com/surajkhan-dev/qevora-helpdesk)
 
-A full-stack helpdesk application designed to support customer ticket creation, tracking, and management through a React-based interface and an Express REST API.
+A full-stack helpdesk application built with a React frontend and an Express REST API backed by MongoDB. It demonstrates user authentication flows and ticket management functionality.
 
 **Key Features**
 - User registration and login
@@ -97,7 +113,7 @@ A full-stack helpdesk application designed to support customer ticket creation, 
 
 - Strengthening JavaScript fundamentals and advanced concepts
 - Improving React.js skills and frontend application architecture
-- Building and understanding REST APIs with Node.js and Express.js
+- Building REST APIs with Node.js and Express.js
 - Working with MongoDB and backend integration
 - Improving application security, validation, and error handling
 - Developing full-stack features through hands-on projects

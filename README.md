@@ -29,7 +29,7 @@ I'm a Computer Science and Engineering graduate interested in building practical
 
 ### Java Full Stack Development Intern
 **QSpiders – A Unit of Test Yantra Software Solutions (India) Pvt. Ltd.**  
-Bangalore, India | **8 Months**
+Bangalore, India | **December 2025 – August 2026** | **8 Months**
 
 - Completed hands-on Java Full Stack development training and practical assignments.
 - Practised Java programming, object-oriented concepts, SQL, JDBC, Servlets, JSP, Hibernate, and Spring technologies.

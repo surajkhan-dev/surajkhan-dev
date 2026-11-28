@@ -1,6 +1,6 @@
 # Hi, I'm Suraj Khan 👋
 
-### Software Developer | React.js | JavaScript | MERN Stack Development
+### Software Developer | React.js | JavaScript | MERN Stack
 
 <p>
   <a href="mailto:surajkhanghatal@gmail.com">
@@ -14,27 +14,28 @@
   </a>
 </p>
 
-I'm a Computer Science and Engineering graduate interested in building modern web applications. I work with JavaScript and React.js, and I'm expanding my skills across the MERN stack through hands-on project development.
+I'm a Computer Science and Engineering graduate focused on building practical web applications. I enjoy developing responsive user interfaces with React.js and JavaScript, and I'm expanding my skills in backend development with Node.js, Express.js, and MongoDB.
 
 ## About Me
 
 - 🎓 B.Tech in Computer Science and Engineering (2024)
-- 💻 Building responsive web interfaces with React.js and JavaScript
-- 🚀 Developing **Shopora**, an e-commerce portfolio project
-- 🌱 Learning backend development with Node.js, Express.js and MongoDB
+- 💻 Interested in frontend and full-stack web development
+- ⚛️ Building interactive web applications with React.js
+- 🚀 Developing portfolio projects including Shopora and Qevora Helpdesk
+- 🌱 Currently strengthening JavaScript and MERN stack development skills
 - 📍 West Bengal, India
 
 ## Technical Skills
 
 **Frontend**
-  
+
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 
-**Backend & Database — Currently Learning**
+**Backend & Database — Learning and Project Development**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
@@ -52,33 +53,64 @@ I'm a Computer Science and Engineering graduate interested in building modern we
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-## Featured Project
+## Featured Projects
 
-### 🛍️ [Shopora — E-Commerce Web Application](https://shopora-ecommerce-nu.vercel.app/)
+### 🛍️ [Shopora — E-Commerce Web Application](https://github.com/surajkhan-dev/shopora-ecommerce)
 
-A responsive e-commerce frontend built with React.js, JavaScript and Tailwind CSS. Shopora is an ongoing portfolio project focused on practical application development.
+A responsive e-commerce frontend built with React.js, JavaScript, and Tailwind CSS. The project focuses on reusable components, interactive product browsing, and shopping cart functionality.
 
-**Current Features**
+**Key Features**
 - Responsive product browsing interface
-- Product search and sorting by name and price
-- Add-to-cart functionality
-- Cart quantity updates and item removal
-- Automatic cart total calculation
-- Reusable React components and state management
+- Product search, category filtering, and sorting
+- Product details and quantity selection
+- Add-to-cart, quantity updates, and item removal
+- Dynamic cart count and total price calculation
+- Login and registration interfaces with basic client-side validation
+
+**Tech Stack:** React.js · JavaScript · Tailwind CSS · Vite
 
 **[🌐 Live Demo](https://shopora-ecommerce-nu.vercel.app/)** · **[💻 Source Code](https://github.com/surajkhan-dev/shopora-ecommerce)**
+
+> Shopora is currently a frontend-focused project. Backend integration, database persistence, and real authentication are planned improvements.
+
+---
+
+### 🎫 [Qevora Helpdesk — Full-Stack Ticket Management Application](https://github.com/surajkhan-dev/qevora-helpdesk)
+
+A full-stack helpdesk application designed to support customer ticket creation, tracking, and management through a React-based interface and an Express REST API.
+
+**Key Features**
+- User registration and login
+- Password hashing and JWT-based authentication
+- Protected frontend routes
+- Ticket creation and management
+- Ticket dashboard with search, filtering, sorting, and pagination
+- Ticket details, editing, priority, and status workflows
+
+**Tech Stack:** React · Vite · Tailwind CSS · Node.js · Express.js · MongoDB · Mongoose · JWT
+
+**[🌐 Live Demo](https://qevora-helpdesk.vercel.app/)** · **[💻 Source Code](https://github.com/surajkhan-dev/qevora-helpdesk)**
+
+> Qevora is an active development project. Backend ticket authorization and role-based access controls are still being developed; it is not yet presented as a production-ready support platform.
 
 ## Current Learning Focus
 
 - Strengthening JavaScript fundamentals and advanced concepts
-- Improving React.js and frontend application architecture
-- Building REST APIs with Node.js and Express.js
-- Working with MongoDB and connecting frontend applications to a backend
+- Improving React.js skills and frontend application architecture
+- Building and understanding REST APIs with Node.js and Express.js
+- Working with MongoDB and backend integration
+- Improving application security, validation, and error handling
 - Developing full-stack features through hands-on projects
 
-## Let's Connect
+## Career Interests
 
-I'm interested in **Junior Software Developer, React.js Developer and entry-level MERN Stack opportunities**.
+I'm interested in entry-level opportunities such as:
+- Junior Frontend Developer
+- React.js Developer
+- Junior Software Developer
+- Entry-Level MERN Stack Developer
+
+## Let's Connect
 
 - **Email:** [surajkhanghatal@gmail.com](mailto:surajkhanghatal@gmail.com)
 - **LinkedIn:** [linkedin.com/in/suraj-khan22](https://www.linkedin.com/in/suraj-khan22/)
